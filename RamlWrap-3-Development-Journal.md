@@ -13,4 +13,9 @@ Main features for version 3:
 2. Generate a list of API's from a spec and add to the URLs
 3. Create the wrapper functions that will produce examples, or call the mapped functions
 4. Fix the mapper for different verb types (feature request)
+
+Minor things:
+
+5. Moving ramlwrap from Jmons personal space to the invalidentry space
+6. Appointing a second (or even a third) package maintainer to allow swifter releases.
 5. Consider Django / Flask support from day 1.
