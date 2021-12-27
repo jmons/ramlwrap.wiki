@@ -1,0 +1,16 @@
+At the time of writing, the future of RamlWrap is under consideration: 
+
+1. RAML is dead, long live OpenAPI spec. (Mulesoft has joined the consortium, and it makes sense for this standardisation. The things we like about RAML (especially the schema support) are all available in OpenAPI). 
+2. The API parsing is available in other libraries, which means we could take that and focus on the API generation/stubbing features.
+3. Most other OpenAPI Python / Django (and Flask) focus on reversing your code into an API spec, where this works in reverse - it forces your code to meet the API spec.
+4. We could finally make the vision of this working with Flask
+
+One big question is whether we bother to make the documentor in version 3, or drop that and suggest people use another library (or split that library out?) There are some good open-API-documenter (and sample) libraries/applications out there.
+
+Main features for version 3:
+
+1. Better support for the full OpenAPI standard (via a lib)
+2. Generate a list of API's from a spec and add to the URLs
+3. Create the wrapper functions that will produce examples, or call the mapped functions
+4. Fix the mapper for different verb types (feature request)
+5. Consider Django / Flask support from day 1.
