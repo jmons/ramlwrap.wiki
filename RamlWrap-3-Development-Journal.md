@@ -5,7 +5,7 @@ At the time of writing, the future of RamlWrap is under consideration:
 3. Most other OpenAPI Python / Django (and Flask) focus on reversing your code into an API spec, where this works in reverse - it forces your code to meet the API spec.
 4. ~We could finally make the vision of this working with Flask~
 
-One big question is whether we bother to make the documentor in version 3, or drop that and suggest people use another library (or split that library out?) There are some good open-API-documenter (and sample) libraries/applications out there.
+One big question is whether we bother to make the documentor in version 3, or drop that and suggest people use another library (or split that library out?) There are some good open-API-documenter (and sample) libraries/applications out there. This has general agreement from the current batch of users. It would be nice to have a suggestion of a good, compatible library or tool-chain for spec publishing.
 
 Main features for version 3:
 
@@ -34,3 +34,5 @@ Flexibility:
 1. Multiple example / content type of up and reply - default or selector
 2. Error handling (as per ramlwrap 1/2)
 3. Definition of endpoints for HTTP verbs in config allowing specific routing for POST/GET etc.
+
+Currently only targeting OpenAPI 3 / 3.1
